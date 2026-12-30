@@ -1,0 +1,9 @@
+
+.publicNote{background:#164d49;color:#fff;text-align:center;font-size:13px;line-height:1.65;padding:8px 20px;letter-spacing:.01em}
+.publicTools{flex-wrap:wrap;margin-top:1.2rem}
+.publicLinks{padding-top:12px;gap:10px}.publicLinks a,#modal a{color:#116462;text-underline-offset:4px;font-weight:600}
+.codeTrial{margin:18px 0 0}.codeTrial #code{min-width:0;flex:1}
+#amount{margin:20px 0;line-height:1.9}#amount strong{font-size:22px}
+button[data-action=sampleAnswers]{margin-top:.85rem}
+@media(max-width:600px){.publicNote{font-size:12px;text-align:left;padding:7px 16px}.publicTools{display:grid;grid-template-columns:1fr 1fr;gap:8px}.publicTools button{padding:10px 6px;font-size:13px}header .actions{flex-wrap:wrap;justify-content:flex-end}.publicLinks a{font-size:14px}}
+@media print{.publicNote{display:block;color:#233b3a}}
